@@ -25,3 +25,16 @@ http://dl-cdn.alpinelinux.org/alpine/v3.9/releases/
 
 Not sure have to read up on the repo list meaning.
 
+
+----
+
+Tools to download:
+
+```
+apk add nodejs
+apk update
+apk upgrade
+apk add busybox-extras
+apk add git
+apk add python3
+```
