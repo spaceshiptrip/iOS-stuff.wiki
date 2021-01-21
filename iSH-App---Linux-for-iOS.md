@@ -31,10 +31,14 @@ Not sure have to read up on the repo list meaning.
 Tools to download:
 
 ```
-apk add nodejs
 apk update
 apk upgrade
+
 apk add busybox-extras
+
+apk add nodejs
+apk add npm
+
 apk add git
 apk add python3
 ```
